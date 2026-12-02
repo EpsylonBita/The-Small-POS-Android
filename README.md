@@ -2,7 +2,7 @@
 
 **An offline-first mobile till for Android phones and tablets.** Take orders and look up products from your device; work is saved locally and syncs when connectivity returns.
 
-[Download the latest Android APK](https://github.com/EpsylonBita/The-Small-POS-Android/releases/latest) | [All Android releases](../../releases) | [Product website](https://www.the-small.ai/)
+[Download the latest Android APK](https://github.com/EpsylonBita/The-Small-POS-Android/releases/latest) | [All Android releases](https://github.com/EpsylonBita/The-Small-POS-Android/releases) | [Product website](https://www.the-small.ai/)
 
 <img src="docs/media/android-pos-demo.png" alt="The Small Android POS product catalogue in a test environment" width="300">
 
